@@ -45,6 +45,20 @@ Electronics and Telecommunications Engineering
 
 2023 - 2027 (Expected)
 
+## Contact with me
+
+- Email: anhluanbui1272005@gmail.
+- LinkedIn: https://www.linkedin.com/in/b%C3%B9i-ng%C3%B4-anh-lu%C3%A2n-13a54a428
+- Location: Ho Chi Minh City, Vietnam
+
+**Open to internship opportunities in:**
+
+- Analog IC Design
+- Mixed-Signal IC Design
+- Digital IC Design
+- Hardware Engineering
+
+
 | Academic Information | Result |
 |---|---|
 | Cumulative GPA (4.0 Scale) | **3.41 / 4.00** |
