@@ -51,7 +51,7 @@ Electronics and Telecommunications Engineering
 - LinkedIn: https://www.linkedin.com/in/b%C3%B9i-ng%C3%B4-anh-lu%C3%A2n-13a54a428
 - Location: Ho Chi Minh City, Vietnam
 
-##Open to internship opportunities in:**
+## Open to internship opportunities in
 
 - Analog IC Design
 - Mixed-Signal IC Design
