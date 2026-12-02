@@ -48,6 +48,7 @@ Electronics and Telecommunications Engineering
 ## Contact with me
 
 - Facebook: https://www.facebook.com/bui.luan.9440
+- Phone: 0868079174
 - Email: anhluanbui1272005@gmail.
 - LinkedIn: https://www.linkedin.com/in/b%C3%B9i-ng%C3%B4-anh-lu%C3%A2n-13a54a428
 - Location: Ho Chi Minh City, Vietnam
